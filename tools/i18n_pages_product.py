@@ -383,7 +383,7 @@ def build_gemini(code: str) -> str:
                     <p class="pricing-desc">{g['c4_desc']}</p>
                     <div class="pricing-price">
                         <span class="price-currency">&yen;</span>
-                        <span class="price-amount">429</span>
+                        <span class="price-amount">448.5</span>
                         <span class="price-period">{g['c4_period']}</span>
                     </div>
                     <ul class="pricing-features">
@@ -400,7 +400,7 @@ def build_gemini(code: str) -> str:
                     <p class="pricing-desc">{g['c5_desc']}</p>
                     <div class="pricing-price">
                         <span class="price-currency">&yen;</span>
-                        <span class="price-amount">632.5</span>
+                        <span class="price-amount">661.25</span>
                         <span class="price-period">{g['c5_period']}</span>
                     </div>
                     <ul class="pricing-features">
