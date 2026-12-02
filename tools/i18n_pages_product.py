@@ -15,7 +15,7 @@ GEMINI = {
     "hero": "We focus on Gemini ready accounts and top-up. After checkout you get a login-ready account or we top up your existing one—Gemini 3, Gemini Pro, and more multimodal plans.",
     "buy": "Buy now",
     "contact": "Contact support",
-    "tags": ["Ultra 20x family seat", "New US Gmail", "Invoice available", "Support 9:00–04:00", "Near-instant delivery"],
+    "tags": ["Official Ultra 5x / 20x top-up", "Ultra 20x family seat", "New US Gmail", "Invoice available", "Support 9:00–04:00", "Near-instant delivery"],
     "sec_h": "Family seat, Gmail & mirror options",
     "sec_p": "Family-group seats and Gmail are auto-delivered after checkout; the mirror offers an all-in-one experience",
     "c1_badge": "Family group",
@@ -35,6 +35,18 @@ GEMINI = {
     "c2_feats": ["Covers Gemini 3 Pro", "Phone & desktop direct access", "GPT + Claude + Gemini + Grok", "95%+ parity with official"],
     "c2_btn": "Buy mirror pass",
     "note": "Virtual goods are non-refundable after purchase—confirm your needs before ordering",
+    "sec2_h": "Official top-up / iOS self-serve cards",
+    "sec2_p": "Credit your own Google account—not a family group. Official iOS self-serve cards, one-month warranty, invoices available.",
+    "c4_badge": "Official top-up",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "iOS self-serve card",
+    "c4_desc": "Top up your own Google account, not a family group. Official top-up / iOS self-serve card, one-month warranty, invoices available.",
+    "c4_period": "/ mo",
+    "c4_feats": ["Ultra 5x official top-up on your account", "iOS self-serve card", "Exclusive—not a family group", "One-month warranty, invoices available"],
+    "c5_badge": "Official top-up",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "iOS self-serve card",
+    "c5_desc": "Top up your own Google account, not a family group. Official top-up / iOS self-serve card, subscription warranty, invoices available.",
+    "c5_period": "/ mo",
+    "c5_feats": ["Ultra 20x official top-up on your account", "iOS self-serve card", "Exclusive—not a family group", "Subscription warranty, invoices available"],
     "why_h": "Why GPTPro", "why_p": "Reliable Gemini account service",
     "why": [
         ("⚡", "Near-instant delivery", "Auto delivery or manual open within seconds after order."),
@@ -56,7 +68,7 @@ GEMINI = {
     "hero": "我們專注提供 Gemini 成品帳號和儲值服務。完成下單即可取得可登入帳號，或幫你在現有帳號中儲值，支援 Gemini 3、Gemini Pro 等多模態體驗。",
     "buy": "立即購買",
     "contact": "聯絡客服",
-    "tags": ["支援 Ultra 20x 家庭組", "支援美區谷歌郵箱", "支援開票", "客服 9:00 - 翌日 4:00", "秒級到帳"],
+    "tags": ["支援 Ultra 5x / 20x 官方代充", "支援 Ultra 20x 家庭組", "支援美區谷歌郵箱", "支援開票", "客服 9:00 - 翌日 4:00", "秒級到帳"],
     "sec_h": "家庭組、郵箱與鏡像站",
     "sec_p": "家庭組席位和郵箱下單後自動發貨，鏡像站提供多合一體驗",
     "c1_badge": "家庭組",
@@ -76,6 +88,18 @@ GEMINI = {
     "c2_feats": ["覆蓋 Gemini 3 Pro", "手機/電腦均可直接存取", "GPT + Claude + Gemini + Grok", "95% 以上能力與官方一致"],
     "c2_btn": "購買鏡像站通行證",
     "note": "虛擬商品購買後不退不換，下單前請確認需求",
+    "sec2_h": "獨享卡密 / 官方代充",
+    "sec2_p": "儲到你自己的谷歌帳號，非家庭組。iOS 通路自助卡密，質保一個月，可開立發票。",
+    "c4_badge": "官方代充",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "iOS 通路自助卡密",
+    "c4_desc": "儲到你自己的谷歌帳號，非家庭組。官方代充 / iOS 通路自助卡密，質保一個月，可開立發票。",
+    "c4_period": "/ 月",
+    "c4_feats": ["Ultra 5x 官方代充，儲自己的帳號", "iOS 通路自助卡密", "非家庭組獨享", "質保一個月，可開立發票"],
+    "c5_badge": "官方代充",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "iOS 通路自助卡密",
+    "c5_desc": "儲到你自己的谷歌帳號，非家庭組。官方代充 / iOS 通路自助卡密，質保訂閱，可開立發票。",
+    "c5_period": "/ 月",
+    "c5_feats": ["Ultra 20x 官方代充，儲自己的帳號", "iOS 通路自助卡密", "非家庭組獨享", "質保訂閱，可開立發票"],
     "why_h": "為什麼選擇 GPTPro代儲", "why_p": "穩定可靠的 Gemini 帳號服務",
     "why": [
         ("⚡", "秒級到帳", "下單後自動出貨或人工秒開，無需等待。"),
@@ -97,7 +121,7 @@ GEMINI = {
     "hero": "Gemini の完成アカウントとチャージに特化。注文後にログイン可能なアカウント、または既存アカウントへのチャージ。Gemini 3 / Pro など多モーダル対応。",
     "buy": "今すぐ購入",
     "contact": "サポートに連絡",
-    "tags": ["Ultra 20x ファミリー席", "米国の新規 Gmail", "請求書対応", "サポート 9:00〜翌4:00", "即時納品"],
+    "tags": ["Ultra 5x / 20x 公式チャージ", "Ultra 20x ファミリー席", "米国の新規 Gmail", "請求書対応", "サポート 9:00〜翌4:00", "即時納品"],
     "sec_h": "ファミリー席、メール、ミラー",
     "sec_p": "ファミリー席と Gmail は注文後に自動発送。ミラーはオールインワン体験",
     "c1_badge": "ファミリー",
@@ -117,6 +141,18 @@ GEMINI = {
     "c2_feats": ["Gemini 3 Pro 対応", "スマホ／PCから直接", "GPT + Claude + Gemini + Grok", "公式と95%以上同等"],
     "c2_btn": "ミラーパスを購入",
     "note": "デジタル商品は購入後の返品不可。注文前にご確認ください",
+    "sec2_h": "専用コード / 公式チャージ",
+    "sec2_p": "ご自身の Google アカウントにチャージ（ファミリーグループではありません）。iOS 公式セルフコード、保証 1 か月、請求書対応。",
+    "c4_badge": "公式チャージ",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "iOS セルフコード",
+    "c4_desc": "ご自身の Google アカウントにチャージ。ファミリーグループではありません。公式チャージ / iOS セルフコード、保証 1 か月、請求書対応。",
+    "c4_period": "/ 月",
+    "c4_feats": ["Ultra 5x 公式チャージ（自分のアカウント）", "iOS セルフコード", "専用・ファミリーグループではない", "保証 1 か月、請求書対応"],
+    "c5_badge": "公式チャージ",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "iOS セルフコード",
+    "c5_desc": "ご自身の Google アカウントにチャージ。ファミリーグループではありません。公式チャージ / iOS セルフコード、サブスク保証、請求書対応。",
+    "c5_period": "/ 月",
+    "c5_feats": ["Ultra 20x 公式チャージ（自分のアカウント）", "iOS セルフコード", "専用・ファミリーグループではない", "サブスク保証、請求書対応"],
     "why_h": "GPTPro を選ぶ理由", "why_p": "安定した Gemini アカウントサービス",
     "why": [
         ("⚡", "即時納品", "注文後に自動発送、または手動ですぐ開通。"),
@@ -138,7 +174,7 @@ GEMINI = {
     "hero": "Gemini 완제품 계정과 충전에 집중합니다. 주문 후 로그인 가능한 계정 또는 기존 계정 충전. Gemini 3, Gemini Pro 등 멀티모달 지원.",
     "buy": "바로 구매",
     "contact": "고객지원 문의",
-    "tags": ["Ultra 20x 가족 좌석", "미국 신규 Gmail", "세금계산서 가능", "지원 9:00–익일 4:00", "즉시 지급"],
+    "tags": ["Ultra 5x / 20x 공식 충전", "Ultra 20x 가족 좌석", "미국 신규 Gmail", "세금계산서 가능", "지원 9:00–익일 4:00", "즉시 지급"],
     "sec_h": "가족 좌석, 메일, 미러",
     "sec_p": "가족 그룹 좌석과 Gmail은 주문 후 자동 발송, 미러는 올인원 경험 제공",
     "c1_badge": "가족 그룹",
@@ -158,6 +194,18 @@ GEMINI = {
     "c2_feats": ["Gemini 3 Pro 지원", "폰/PC 직접 접속", "GPT + Claude + Gemini + Grok", "공식과 95%+ 동등"],
     "c2_btn": "미러 패스 구매",
     "note": "가상 상품은 구매 후 환불·교환 불가. 주문 전 확인하세요",
+    "sec2_h": "전용 카드키 / 공식 충전",
+    "sec2_p": "본인 구글 계정에 충전합니다. 가족 그룹이 아닙니다. iOS 공식 셀프 카드키, 한 달 보증, 세금계산서 가능.",
+    "c4_badge": "공식 충전",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "iOS 셀프 카드키",
+    "c4_desc": "본인 구글 계정에 충전합니다. 가족 그룹이 아닙니다. 공식 충전 / iOS 셀프 카드키, 한 달 보증, 세금계산서 가능.",
+    "c4_period": "/ 월",
+    "c4_feats": ["Ultra 5x 공식 충전, 본인 계정", "iOS 셀프 카드키", "가족 그룹이 아닌 단독", "한 달 보증, 세금계산서 가능"],
+    "c5_badge": "공식 충전",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "iOS 셀프 카드키",
+    "c5_desc": "본인 구글 계정에 충전합니다. 가족 그룹이 아닙니다. 공식 충전 / iOS 셀프 카드키, 구독 보증, 세금계산서 가능.",
+    "c5_period": "/ 월",
+    "c5_feats": ["Ultra 20x 공식 충전, 본인 계정", "iOS 셀프 카드키", "가족 그룹이 아닌 단독", "구독 보증, 세금계산서 가능"],
     "why_h": "GPTPro를 선택하는 이유", "why_p": "안정적인 Gemini 계정 서비스",
     "why": [
         ("⚡", "즉시 지급", "주문 후 자동 발송 또는 수동 즉시 개통."),
@@ -179,7 +227,7 @@ GEMINI = {
     "hero": "Nos enfocamos en cuentas Gemini listas y recargas. Tras el pedido obtienes una cuenta lista o recargamos la tuya: Gemini 3, Gemini Pro y más.",
     "buy": "Comprar ahora",
     "contact": "Contactar soporte",
-    "tags": ["Plaza familiar Ultra 20x", "Gmail US nuevo", "Factura disponible", "Soporte 9:00–04:00", "Entrega casi inmediata"],
+    "tags": ["Recarga oficial Ultra 5x / 20x", "Plaza familiar Ultra 20x", "Gmail US nuevo", "Factura disponible", "Soporte 9:00–04:00", "Entrega casi inmediata"],
     "sec_h": "Plaza familiar, Gmail y espejo",
     "sec_p": "Las plazas de grupo familiar y Gmail se envían automáticamente; el espejo ofrece experiencia todo-en-uno",
     "c1_badge": "Grupo familiar",
@@ -199,6 +247,18 @@ GEMINI = {
     "c2_feats": ["Cubre Gemini 3 Pro", "Móvil y PC acceso directo", "GPT + Claude + Gemini + Grok", "95%+ paridad oficial"],
     "c2_btn": "Comprar pase espejo",
     "note": "Productos virtuales no reembolsables tras la compra—confirma antes de pedir",
+    "sec2_h": "Recarga oficial / códigos iOS",
+    "sec2_p": "Recarga tu propia cuenta de Google, no un grupo familiar. Código iOS de autoservicio, garantía de un mes, facturas disponibles.",
+    "c4_badge": "Recarga oficial",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "Código iOS autoservicio",
+    "c4_desc": "Recarga tu propia cuenta de Google, no un grupo familiar. Recarga oficial / código iOS de autoservicio, garantía de un mes, facturas disponibles.",
+    "c4_period": "/ mes",
+    "c4_feats": ["Recarga oficial Ultra 5x en tu cuenta", "Código iOS de autoservicio", "Exclusivo, no grupo familiar", "Garantía de un mes, facturas disponibles"],
+    "c5_badge": "Recarga oficial",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "Código iOS autoservicio",
+    "c5_desc": "Recarga tu propia cuenta de Google, no un grupo familiar. Recarga oficial / código iOS de autoservicio, garantía de suscripción, facturas disponibles.",
+    "c5_period": "/ mes",
+    "c5_feats": ["Recarga oficial Ultra 20x en tu cuenta", "Código iOS de autoservicio", "Exclusivo, no grupo familiar", "Garantía de suscripción, facturas disponibles"],
     "why_h": "Por qué GPTPro", "why_p": "Servicio de cuentas Gemini fiable",
     "why": [
         ("⚡", "Entrega casi inmediata", "Envío auto o apertura manual en segundos."),
@@ -220,7 +280,7 @@ GEMINI = {
     "hero": "Фокус на готовых аккаунтах Gemini и пополнении. После заказа — аккаунт для входа или пополнение вашего: Gemini 3, Gemini Pro и др.",
     "buy": "Купить сейчас",
     "contact": "Связаться с поддержкой",
-    "tags": ["Место Ultra 20x в семье", "Новый Gmail США", "Счёт-фактура", "Поддержка 9:00–04:00", "Почти мгновенно"],
+    "tags": ["Официальное пополнение Ultra 5x / 20x", "Место Ultra 20x в семье", "Новый Gmail США", "Счёт-фактура", "Поддержка 9:00–04:00", "Почти мгновенно"],
     "sec_h": "Семейное место, Gmail и зеркало",
     "sec_p": "Места в семейной группе и Gmail выдаются автоматически; зеркало — всё в одном",
     "c1_badge": "Семейная группа",
@@ -240,6 +300,18 @@ GEMINI = {
     "c2_feats": ["Gemini 3 Pro", "Телефон и ПК напрямую", "GPT + Claude + Gemini + Grok", "95%+ как у официала"],
     "c2_btn": "Купить пропуск зеркала",
     "note": "Цифровые товары не возвращаются после покупки — уточните потребности заранее",
+    "sec2_h": "Официальное пополнение / iOS-коды",
+    "sec2_p": "Пополнение вашего аккаунта Google, не семейная группа. Официальный iOS-код самообслуживания, гарантия 1 месяц, счета.",
+    "c4_badge": "Официальное пополнение",
+    "c4_name": "Gemini Ultra 5x", "c4_tier": "iOS-код самообслуживания",
+    "c4_desc": "Пополнение вашего аккаунта Google, не семейная группа. Официальное пополнение / iOS-код, гарантия 1 месяц, счета.",
+    "c4_period": "/ мес",
+    "c4_feats": ["Официальное пополнение Ultra 5x на ваш аккаунт", "iOS-код самообслуживания", "Индивидуально, не семейная группа", "Гарантия 1 месяц, счета"],
+    "c5_badge": "Официальное пополнение",
+    "c5_name": "Gemini Ultra 20x", "c5_tier": "iOS-код самообслуживания",
+    "c5_desc": "Пополнение вашего аккаунта Google, не семейная группа. Официальное пополнение / iOS-код, гарантия подписки, счета.",
+    "c5_period": "/ мес",
+    "c5_feats": ["Официальное пополнение Ultra 20x на ваш аккаунт", "iOS-код самообслуживания", "Индивидуально, не семейная группа", "Гарантия подписки, счета"],
     "why_h": "Почему GPTPro", "why_p": "Надёжный сервис аккаунтов Gemini",
     "why": [
         ("⚡", "Почти мгновенно", "Автовыдача или ручное открытие за секунды."),
@@ -263,6 +335,8 @@ def build_gemini(code: str) -> str:
     f1 = "\n".join(f"                        <li>{x}</li>" for x in g["c1_feats"])
     f3 = "\n".join(f"                        <li>{x}</li>" for x in g["c3_feats"])
     f2 = "\n".join(f"                        <li>{x}</li>" for x in g["c2_feats"])
+    f4 = "\n".join(f"                        <li>{x}</li>" for x in g["c4_feats"])
+    f5 = "\n".join(f"                        <li>{x}</li>" for x in g["c5_feats"])
     why = "\n".join(
         f"""                <div class="why-us-card">
                     <div class="why-us-icon">{icon}</div>
@@ -274,6 +348,8 @@ def build_gemini(code: str) -> str:
     buy_ultra = "https://wzyp.cn/item/56oh5g"
     buy_gmail = "https://wzyp.cn/item/uedzy4"
     buy_mirror = "https://new.gemini-ultra.top/list/#/login"
+    buy_ultra5 = "https://wzyp.cn/item/4jyv8j"
+    buy_ultra20 = "https://wzyp.cn/item/f6a7z7"
     return f"""{head_common(g['title'], g['desc'], html_lang, 'gemini/')}
 <body>
 {nav_html(code, 'gemini/', t, 'gemini', buy_ultra, g['cta'])}
@@ -289,6 +365,49 @@ def build_gemini(code: str) -> str:
             </div>
             <div class="hero-tags">
 {tags}
+            </div>
+        </section>
+
+        <section class="pricing-section" id="official-topup">
+            <div class="section-header">
+                <h2>{g['sec2_h']}</h2>
+                <p>{g['sec2_p']}</p>
+            </div>
+            <div class="pricing-grid quad">
+                <div class="pricing-card">
+                    <div class="pricing-badge">{g['c4_badge']}</div>
+                    <div class="pricing-title-row">
+                        <img class="product-mark" src="{ICON['gemini']}" width="28" height="28" alt="" aria-hidden="true">
+                        <h3><span class="product-name">{g['c4_name']}</span> <span class="product-tier">{g['c4_tier']}</span></h3>
+                    </div>
+                    <p class="pricing-desc">{g['c4_desc']}</p>
+                    <div class="pricing-price">
+                        <span class="price-currency">&yen;</span>
+                        <span class="price-amount">429</span>
+                        <span class="price-period">{g['c4_period']}</span>
+                    </div>
+                    <ul class="pricing-features">
+{f4}
+                    </ul>
+                    <a href="{buy_ultra5}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block">{g['buy']}</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-badge">{g['c5_badge']}</div>
+                    <div class="pricing-title-row">
+                        <img class="product-mark" src="{ICON['gemini']}" width="28" height="28" alt="" aria-hidden="true">
+                        <h3><span class="product-name">{g['c5_name']}</span> <span class="product-tier">{g['c5_tier']}</span></h3>
+                    </div>
+                    <p class="pricing-desc">{g['c5_desc']}</p>
+                    <div class="pricing-price">
+                        <span class="price-currency">&yen;</span>
+                        <span class="price-amount">632.5</span>
+                        <span class="price-period">{g['c5_period']}</span>
+                    </div>
+                    <ul class="pricing-features">
+{f5}
+                    </ul>
+                    <a href="{buy_ultra20}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block">{g['buy']}</a>
+                </div>
             </div>
         </section>
 
