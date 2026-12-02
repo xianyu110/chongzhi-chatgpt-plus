@@ -6,18 +6,18 @@ from i18n_ui import UI
 # ---- GEMINI ----
 GEMINI = {
 "en": {
-    "title": "GPTPro – Google Gemini Ready Accounts & Top-up",
-    "desc": "Google Gemini ready accounts and top-up. Gemini 3, Gemini Pro multimodal access without a foreign credit card. Support 9:00–04:00, near-instant delivery.",
-    "logo_sub": "Gemini accounts & top-up",
+    "title": "GPTPro – Google Gemini Official Top-up & Mirror",
+    "desc": "Official Gemini Pro, Ultra 5x and Ultra 20x top-up onto your own Google account, plus a multi-model mirror. No foreign credit card. Support 9:00–04:00, near-instant delivery.",
+    "logo_sub": "Gemini official top-up",
     "cta": "Top up now",
-    "badge": "Google Gemini official accounts & mirror",
-    "h1": "Google Gemini Ready Accounts & Top-up",
-    "hero": "We focus on Gemini ready accounts and top-up. After checkout you get a login-ready account or we top up your existing one—Gemini 3, Gemini Pro, and more multimodal plans.",
+    "badge": "Google Gemini official top-up & mirror",
+    "h1": "Google Gemini Official Top-up & Mirror",
+    "hero": "Official iOS self-serve top-up onto your own Google account—Gemini Pro, Ultra 5x and Ultra 20x—plus a multi-model mirror site.",
     "buy": "Buy now",
     "contact": "Contact support",
-    "tags": ["Official Ultra 5x / 20x top-up", "Ultra 20x family seat", "New US Gmail", "Invoice available", "Support 9:00–04:00", "Near-instant delivery"],
-    "sec_h": "Family seat, Gmail & mirror options",
-    "sec_p": "Family-group seats and Gmail are auto-delivered after checkout; the mirror offers an all-in-one experience",
+    "tags": ["Official Gemini Pro top-up", "Official Ultra 5x / 20x top-up", "Invoice available", "Support 9:00–04:00", "Near-instant delivery"],
+    "sec_h": "Mirror site",
+    "sec_p": "The mirror offers an all-in-one experience without official IP, region, or payment limits",
     "c1_badge": "Family group",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "Shared seat",
     "c1_desc": "Join a family group for Gemini Ultra 20x, with random Flow credits and a 30-day warranty.",
@@ -47,6 +47,11 @@ GEMINI = {
     "c5_desc": "Top up your own Google account, not a family group. Official top-up / iOS self-serve card, subscription warranty, invoices available.",
     "c5_period": "/ mo",
     "c5_feats": ["Ultra 20x official top-up on your account", "iOS self-serve card", "Exclusive—not a family group", "Subscription warranty, invoices available"],
+    "c6_badge": "Official top-up",
+    "c6_name": "Gemini Pro", "c6_tier": "iOS self-serve card",
+    "c6_desc": "Top up your own Google account, not a family group. Official top-up / iOS self-serve card, one-month warranty, invoices available.",
+    "c6_period": "/ mo",
+    "c6_feats": ["Gemini Pro official top-up on your account", "iOS self-serve card", "Exclusive—not a family group", "One-month warranty, invoices available"],
     "why_h": "Why GPTPro", "why_p": "Reliable Gemini account service",
     "why": [
         ("⚡", "Near-instant delivery", "Auto delivery or manual open within seconds after order."),
@@ -59,18 +64,18 @@ GEMINI = {
     "corp": "Corporate transfer / company card accepted",
 },
 "zh-tw": {
-    "title": "GPTPro代儲 - Google Gemini 成品帳號 & 儲值服務",
-    "desc": "Google Gemini 成品帳號與儲值服務，支援 Gemini 3、Gemini Pro 等多模態體驗，無需海外信用卡，客服 9:00 - 翌日 4:00，秒級到帳。",
-    "logo_sub": "Gemini 帳號 & 儲值",
+    "title": "GPTPro代儲 - Google Gemini 官方代充 & 鏡像站",
+    "desc": "Gemini Pro、Ultra 5x / 20x 官方代充，卡密儲到你自己的谷歌帳號，另提供多模型鏡像站。無需海外信用卡，客服 9:00 - 翌日 4:00，秒級到帳。",
+    "logo_sub": "Gemini 官方代充",
     "cta": "立即儲值",
-    "badge": "Google Gemini 官方帳號 & 鏡像站",
-    "h1": "Google Gemini 成品帳號 & 儲值",
-    "hero": "我們專注提供 Gemini 成品帳號和儲值服務。完成下單即可取得可登入帳號，或幫你在現有帳號中儲值，支援 Gemini 3、Gemini Pro 等多模態體驗。",
+    "badge": "Google Gemini 官方代充 & 鏡像站",
+    "h1": "Google Gemini 官方代充 & 鏡像站",
+    "hero": "我們專注提供 Gemini 官方代充和鏡像站服務。卡密儲到你自己的谷歌帳號，支援 Gemini Pro、Ultra 5x / 20x，也可使用鏡像站體驗多模型。",
     "buy": "立即購買",
     "contact": "聯絡客服",
-    "tags": ["支援 Ultra 5x / 20x 官方代充", "支援 Ultra 20x 家庭組", "支援美區谷歌郵箱", "支援開票", "客服 9:00 - 翌日 4:00", "秒級到帳"],
-    "sec_h": "家庭組、郵箱與鏡像站",
-    "sec_p": "家庭組席位和郵箱下單後自動發貨，鏡像站提供多合一體驗",
+    "tags": ["支援 Gemini Pro 官方代充", "支援 Ultra 5x / 20x 官方代充", "支援開票", "客服 9:00 - 翌日 4:00", "秒級到帳"],
+    "sec_h": "鏡像站",
+    "sec_p": "鏡像站提供多合一體驗，免去官網的 IP、地區和支付限制",
     "c1_badge": "家庭組",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "非獨享席位",
     "c1_desc": "加入家庭組後使用 Gemini Ultra 20x，積分隨機，質保 30 天。",
@@ -100,6 +105,11 @@ GEMINI = {
     "c5_desc": "儲到你自己的谷歌帳號，非家庭組。官方代充 / iOS 通路自助卡密，質保訂閱，可開立發票。",
     "c5_period": "/ 月",
     "c5_feats": ["Ultra 20x 官方代充，儲自己的帳號", "iOS 通路自助卡密", "非家庭組獨享", "質保訂閱，可開立發票"],
+    "c6_badge": "官方代充",
+    "c6_name": "Gemini Pro", "c6_tier": "iOS 通路自助卡密",
+    "c6_desc": "儲到你自己的谷歌帳號，非家庭組。官方代充 / iOS 通路自助卡密，質保一個月，可開立發票。",
+    "c6_period": "/ 月",
+    "c6_feats": ["Gemini Pro 官方代充，儲自己的帳號", "iOS 通路自助卡密", "非家庭組獨享", "質保一個月，可開立發票"],
     "why_h": "為什麼選擇 GPTPro代儲", "why_p": "穩定可靠的 Gemini 帳號服務",
     "why": [
         ("⚡", "秒級到帳", "下單後自動出貨或人工秒開，無需等待。"),
@@ -112,18 +122,18 @@ GEMINI = {
     "corp": "支援對公轉帳/公司卡付款",
 },
 "ja": {
-    "title": "GPTPro – Google Gemini アカウント＆チャージ",
-    "desc": "Google Gemini の完成アカウントとチャージ。海外クレカ不要。Gemini 3 / Pro など。サポート 9:00〜翌4:00、即時納品。",
-    "logo_sub": "Gemini アカウント＆チャージ",
+    "title": "GPTPro – Google Gemini 公式チャージ＆ミラー",
+    "desc": "Gemini Pro、Ultra 5x / 20x を自分の Google アカウントへ公式チャージ。多モデルのミラーサイトもあり。海外クレカ不要。サポート 9:00〜翌4:00、即時納品。",
+    "logo_sub": "Gemini 公式チャージ",
     "cta": "今すぐチャージ",
-    "badge": "Google Gemini 公式アカウント＆ミラー",
-    "h1": "Google Gemini 完成アカウント＆チャージ",
-    "hero": "Gemini の完成アカウントとチャージに特化。注文後にログイン可能なアカウント、または既存アカウントへのチャージ。Gemini 3 / Pro など多モーダル対応。",
+    "badge": "Google Gemini 公式チャージ＆ミラー",
+    "h1": "Google Gemini 公式チャージ＆ミラー",
+    "hero": "自分の Google アカウントへ公式 iOS カードでチャージ。Gemini Pro、Ultra 5x / 20x に対応し、ミラーサイトで複数モデルも利用できます。",
     "buy": "今すぐ購入",
     "contact": "サポートに連絡",
-    "tags": ["Ultra 5x / 20x 公式チャージ", "Ultra 20x ファミリー席", "米国の新規 Gmail", "請求書対応", "サポート 9:00〜翌4:00", "即時納品"],
-    "sec_h": "ファミリー席、メール、ミラー",
-    "sec_p": "ファミリー席と Gmail は注文後に自動発送。ミラーはオールインワン体験",
+    "tags": ["Gemini Pro 公式チャージ", "Ultra 5x / 20x 公式チャージ", "請求書対応", "サポート 9:00〜翌4:00", "即時納品"],
+    "sec_h": "ミラーサイト",
+    "sec_p": "ミラーはオールインワン体験。公式の IP・地域・決済制限を回避",
     "c1_badge": "ファミリー",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "共有席",
     "c1_desc": "ファミリーグループに参加して Gemini Ultra 20x を利用。Flow ポイントはランダム、保証 30 日。",
@@ -153,6 +163,11 @@ GEMINI = {
     "c5_desc": "ご自身の Google アカウントにチャージ。ファミリーグループではありません。公式チャージ / iOS セルフコード、サブスク保証、請求書対応。",
     "c5_period": "/ 月",
     "c5_feats": ["Ultra 20x 公式チャージ（自分のアカウント）", "iOS セルフコード", "専用・ファミリーグループではない", "サブスク保証、請求書対応"],
+    "c6_badge": "公式チャージ",
+    "c6_name": "Gemini Pro", "c6_tier": "iOS セルフコード",
+    "c6_desc": "自分の Google アカウントへチャージ（ファミリーグループではありません）。公式チャージ / iOS セルフコード、1か月保証、請求書対応。",
+    "c6_period": "/ 月",
+    "c6_feats": ["Gemini Pro 公式チャージ（自分のアカウント）", "iOS セルフコード", "専用・ファミリーグループではない", "1か月保証、請求書対応"],
     "why_h": "GPTPro を選ぶ理由", "why_p": "安定した Gemini アカウントサービス",
     "why": [
         ("⚡", "即時納品", "注文後に自動発送、または手動ですぐ開通。"),
@@ -165,18 +180,18 @@ GEMINI = {
     "corp": "対公振込／会社カード対応",
 },
 "ko": {
-    "title": "GPTPro – Google Gemini 계정 & 충전",
-    "desc": "Google Gemini 완제품 계정과 충전. 해외 카드 없이 Gemini 3 / Pro. 고객지원 9:00–익일 4:00, 즉시 지급.",
-    "logo_sub": "Gemini 계정 & 충전",
+    "title": "GPTPro – Google Gemini 공식 충전 & 미러",
+    "desc": "Gemini Pro, Ultra 5x / 20x를 본인 Google 계정에 공식 충전. 멀티 모델 미러 사이트도 제공. 해외 카드 불필요. 고객지원 9:00–익일 4:00, 즉시 지급.",
+    "logo_sub": "Gemini 공식 충전",
     "cta": "지금 충전",
-    "badge": "Google Gemini 공식 계정 & 미러",
-    "h1": "Google Gemini 완제품 계정 & 충전",
-    "hero": "Gemini 완제품 계정과 충전에 집중합니다. 주문 후 로그인 가능한 계정 또는 기존 계정 충전. Gemini 3, Gemini Pro 등 멀티모달 지원.",
+    "badge": "Google Gemini 공식 충전 & 미러",
+    "h1": "Google Gemini 공식 충전 & 미러",
+    "hero": "본인 Google 계정에 공식 iOS 카드로 충전합니다. Gemini Pro, Ultra 5x / 20x를 지원하며, 미러 사이트로 여러 모델도 이용할 수 있습니다.",
     "buy": "바로 구매",
     "contact": "고객지원 문의",
-    "tags": ["Ultra 5x / 20x 공식 충전", "Ultra 20x 가족 좌석", "미국 신규 Gmail", "세금계산서 가능", "지원 9:00–익일 4:00", "즉시 지급"],
-    "sec_h": "가족 좌석, 메일, 미러",
-    "sec_p": "가족 그룹 좌석과 Gmail은 주문 후 자동 발송, 미러는 올인원 경험 제공",
+    "tags": ["Gemini Pro 공식 충전", "Ultra 5x / 20x 공식 충전", "세금계산서 가능", "지원 9:00–익일 4:00", "즉시 지급"],
+    "sec_h": "미러 사이트",
+    "sec_p": "미러는 올인원 경험을 제공하며, 공식 IP·지역·결제 제한이 없습니다",
     "c1_badge": "가족 그룹",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "공유 좌석",
     "c1_desc": "가족 그룹에 참여해 Gemini Ultra 20x를 사용합니다. Flow 크레딧은 랜덤, 보증 30일.",
@@ -206,6 +221,11 @@ GEMINI = {
     "c5_desc": "본인 구글 계정에 충전합니다. 가족 그룹이 아닙니다. 공식 충전 / iOS 셀프 카드키, 구독 보증, 세금계산서 가능.",
     "c5_period": "/ 월",
     "c5_feats": ["Ultra 20x 공식 충전, 본인 계정", "iOS 셀프 카드키", "가족 그룹이 아닌 단독", "구독 보증, 세금계산서 가능"],
+    "c6_badge": "공식 충전",
+    "c6_name": "Gemini Pro", "c6_tier": "iOS 셀프 카드키",
+    "c6_desc": "본인 Google 계정에 충전하며, 가족 그룹이 아닙니다. 공식 충전 / iOS 셀프 카드키, 한 달 보증, 세금계산서 가능.",
+    "c6_period": "/ 월",
+    "c6_feats": ["Gemini Pro 공식 충전, 본인 계정", "iOS 셀프 카드키", "가족 그룹이 아닌 단독", "한 달 보증, 세금계산서 가능"],
     "why_h": "GPTPro를 선택하는 이유", "why_p": "안정적인 Gemini 계정 서비스",
     "why": [
         ("⚡", "즉시 지급", "주문 후 자동 발송 또는 수동 즉시 개통."),
@@ -218,18 +238,18 @@ GEMINI = {
     "corp": "법인 이체 / 회사 카드 가능",
 },
 "es": {
-    "title": "GPTPro – Cuentas Gemini listas y recarga",
-    "desc": "Cuentas Google Gemini listas y recarga. Gemini 3 / Pro sin tarjeta extranjera. Soporte 9:00–04:00, entrega casi inmediata.",
-    "logo_sub": "Cuentas y recarga Gemini",
+    "title": "GPTPro – Recarga oficial Gemini y espejo",
+    "desc": "Recarga oficial de Gemini Pro, Ultra 5x y Ultra 20x en tu cuenta de Google, más un sitio espejo multimodelo. Sin tarjeta extranjera. Soporte 9:00–04:00, entrega casi inmediata.",
+    "logo_sub": "Recarga oficial Gemini",
     "cta": "Recargar ahora",
-    "badge": "Cuentas oficiales Gemini y espejo",
-    "h1": "Cuentas Google Gemini listas y recarga",
-    "hero": "Nos enfocamos en cuentas Gemini listas y recargas. Tras el pedido obtienes una cuenta lista o recargamos la tuya: Gemini 3, Gemini Pro y más.",
+    "badge": "Recarga oficial Gemini y espejo",
+    "h1": "Recarga oficial Google Gemini y espejo",
+    "hero": "Recarga oficial iOS de autoservicio en tu propia cuenta de Google: Gemini Pro, Ultra 5x y Ultra 20x, más un sitio espejo multimodelo.",
     "buy": "Comprar ahora",
     "contact": "Contactar soporte",
-    "tags": ["Recarga oficial Ultra 5x / 20x", "Plaza familiar Ultra 20x", "Gmail US nuevo", "Factura disponible", "Soporte 9:00–04:00", "Entrega casi inmediata"],
-    "sec_h": "Plaza familiar, Gmail y espejo",
-    "sec_p": "Las plazas de grupo familiar y Gmail se envían automáticamente; el espejo ofrece experiencia todo-en-uno",
+    "tags": ["Recarga oficial Gemini Pro", "Recarga oficial Ultra 5x / 20x", "Factura disponible", "Soporte 9:00–04:00", "Entrega casi inmediata"],
+    "sec_h": "Sitio espejo",
+    "sec_p": "El espejo ofrece una experiencia todo-en-uno, sin límites oficiales de IP, región o pago",
     "c1_badge": "Grupo familiar",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "Plaza compartida",
     "c1_desc": "Únete a un grupo familiar para Gemini Ultra 20x, con créditos Flow aleatorios y garantía de 30 días.",
@@ -259,6 +279,11 @@ GEMINI = {
     "c5_desc": "Recarga tu propia cuenta de Google, no un grupo familiar. Recarga oficial / código iOS de autoservicio, garantía de suscripción, facturas disponibles.",
     "c5_period": "/ mes",
     "c5_feats": ["Recarga oficial Ultra 20x en tu cuenta", "Código iOS de autoservicio", "Exclusivo, no grupo familiar", "Garantía de suscripción, facturas disponibles"],
+    "c6_badge": "Recarga oficial",
+    "c6_name": "Gemini Pro", "c6_tier": "Código iOS de autoservicio",
+    "c6_desc": "Recarga tu propia cuenta de Google, no un grupo familiar. Recarga oficial / código iOS de autoservicio, garantía de un mes, facturas disponibles.",
+    "c6_period": "/ mes",
+    "c6_feats": ["Recarga oficial Gemini Pro en tu cuenta", "Código iOS de autoservicio", "Exclusivo, no grupo familiar", "Garantía de un mes, facturas disponibles"],
     "why_h": "Por qué GPTPro", "why_p": "Servicio de cuentas Gemini fiable",
     "why": [
         ("⚡", "Entrega casi inmediata", "Envío auto o apertura manual en segundos."),
@@ -271,18 +296,18 @@ GEMINI = {
     "corp": "Transferencia corporativa / tarjeta de empresa",
 },
 "ru": {
-    "title": "GPTPro – Аккаунты Google Gemini и пополнение",
-    "desc": "Готовые аккаунты Google Gemini и пополнение. Gemini 3 / Pro без зарубежной карты. Поддержка 9:00–04:00, почти мгновенная выдача.",
-    "logo_sub": "Аккаунты и пополнение Gemini",
+    "title": "GPTPro – Официальное пополнение Gemini и зеркало",
+    "desc": "Официальное пополнение Gemini Pro, Ultra 5x и Ultra 20x на ваш аккаунт Google, плюс мультимодельное зеркало. Без зарубежной карты. Поддержка 9:00–04:00, почти мгновенная выдача.",
+    "logo_sub": "Официальное пополнение Gemini",
     "cta": "Пополнить сейчас",
-    "badge": "Официальные аккаунты Gemini и зеркало",
-    "h1": "Готовые аккаунты Google Gemini и пополнение",
-    "hero": "Фокус на готовых аккаунтах Gemini и пополнении. После заказа — аккаунт для входа или пополнение вашего: Gemini 3, Gemini Pro и др.",
+    "badge": "Официальное пополнение Gemini и зеркало",
+    "h1": "Официальное пополнение Google Gemini и зеркало",
+    "hero": "Официальное iOS-пополнение на ваш аккаунт Google: Gemini Pro, Ultra 5x и Ultra 20x, плюс мультимодельное зеркало.",
     "buy": "Купить сейчас",
     "contact": "Связаться с поддержкой",
-    "tags": ["Официальное пополнение Ultra 5x / 20x", "Место Ultra 20x в семье", "Новый Gmail США", "Счёт-фактура", "Поддержка 9:00–04:00", "Почти мгновенно"],
-    "sec_h": "Семейное место, Gmail и зеркало",
-    "sec_p": "Места в семейной группе и Gmail выдаются автоматически; зеркало — всё в одном",
+    "tags": ["Официальное пополнение Gemini Pro", "Официальное пополнение Ultra 5x / 20x", "Счёт-фактура", "Поддержка 9:00–04:00", "Почти мгновенно"],
+    "sec_h": "Зеркало",
+    "sec_p": "Зеркало даёт всё в одном, без официальных ограничений по IP, региону и оплате",
     "c1_badge": "Семейная группа",
     "c1_name": "Gemini Ultra 20x", "c1_tier": "Общее место",
     "c1_desc": "Вступите в семейную группу для Gemini Ultra 20x: случайные кредиты Flow и гарантия 30 дней.",
@@ -312,6 +337,11 @@ GEMINI = {
     "c5_desc": "Пополнение вашего аккаунта Google, не семейная группа. Официальное пополнение / iOS-код, гарантия подписки, счета.",
     "c5_period": "/ мес",
     "c5_feats": ["Официальное пополнение Ultra 20x на ваш аккаунт", "iOS-код самообслуживания", "Индивидуально, не семейная группа", "Гарантия подписки, счета"],
+    "c6_badge": "Официальное пополнение",
+    "c6_name": "Gemini Pro", "c6_tier": "iOS-код самообслуживания",
+    "c6_desc": "Пополнение вашего аккаунта Google, не семейная группа. Официальное пополнение / iOS-код, гарантия 1 месяц, счета.",
+    "c6_period": "/ мес",
+    "c6_feats": ["Официальное пополнение Gemini Pro на ваш аккаунт", "iOS-код самообслуживания", "Индивидуально, не семейная группа", "Гарантия 1 месяц, счета"],
     "why_h": "Почему GPTPro", "why_p": "Надёжный сервис аккаунтов Gemini",
     "why": [
         ("⚡", "Почти мгновенно", "Автовыдача или ручное открытие за секунды."),
@@ -332,11 +362,10 @@ def build_gemini(code: str) -> str:
     t = {**u, "logo_sub": g["logo_sub"]}
     _, _, html_lang, _ = locale_by_code(code)
     tags = "\n".join(f'                <span class="tag">{x}</span>' for x in g["tags"])
-    f1 = "\n".join(f"                        <li>{x}</li>" for x in g["c1_feats"])
-    f3 = "\n".join(f"                        <li>{x}</li>" for x in g["c3_feats"])
     f2 = "\n".join(f"                        <li>{x}</li>" for x in g["c2_feats"])
     f4 = "\n".join(f"                        <li>{x}</li>" for x in g["c4_feats"])
     f5 = "\n".join(f"                        <li>{x}</li>" for x in g["c5_feats"])
+    f6 = "\n".join(f"                        <li>{x}</li>" for x in g["c6_feats"])
     why = "\n".join(
         f"""                <div class="why-us-card">
                     <div class="why-us-icon">{icon}</div>
@@ -345,14 +374,13 @@ def build_gemini(code: str) -> str:
                 </div>"""
         for icon, h, p in g["why"]
     )
-    buy_ultra = "https://wzyp.cn/item/56oh5g"
-    buy_gmail = "https://wzyp.cn/item/uedzy4"
+    buy_pro = "https://wzyp.cn/item/358zsr"
     buy_mirror = "https://new.gemini-ultra.top/list/#/login"
     buy_ultra5 = "https://wzyp.cn/item/4jyv8j"
     buy_ultra20 = "https://wzyp.cn/item/f6a7z7"
     return f"""{head_common(g['title'], g['desc'], html_lang, 'gemini/')}
 <body>
-{nav_html(code, 'gemini/', t, 'gemini', buy_ultra, g['cta'])}
+{nav_html(code, 'gemini/', t, 'gemini', buy_pro, g['cta'])}
 
     <div class="container">
         <section class="hero">
@@ -360,7 +388,7 @@ def build_gemini(code: str) -> str:
             <h1 class="hero-title"><img class="hero-brand-mark" src="{ICON['gemini']}" width="40" height="40" alt="" aria-hidden="true"> {g['h1']}</h1>
             <p class="hero-desc">{g['hero']}</p>
             <div class="hero-actions">
-                <a href="{buy_ultra}" target="_blank" rel="noopener noreferrer" class="btn-primary">{g['buy']}</a>
+                <a href="{buy_pro}" target="_blank" rel="noopener noreferrer" class="btn-primary">{g['buy']}</a>
                 <a href="#contact" class="btn-secondary">{g['contact']}</a>
             </div>
             <div class="hero-tags">
@@ -374,6 +402,23 @@ def build_gemini(code: str) -> str:
                 <p>{g['sec2_p']}</p>
             </div>
             <div class="pricing-grid quad">
+                <div class="pricing-card">
+                    <div class="pricing-badge">{g['c6_badge']}</div>
+                    <div class="pricing-title-row">
+                        <img class="product-mark" src="{ICON['gemini']}" width="28" height="28" alt="" aria-hidden="true">
+                        <h3><span class="product-name">{g['c6_name']}</span> <span class="product-tier">{g['c6_tier']}</span></h3>
+                    </div>
+                    <p class="pricing-desc">{g['c6_desc']}</p>
+                    <div class="pricing-price">
+                        <span class="price-currency">&yen;</span>
+                        <span class="price-amount">132.25</span>
+                        <span class="price-period">{g['c6_period']}</span>
+                    </div>
+                    <ul class="pricing-features">
+{f6}
+                    </ul>
+                    <a href="{buy_pro}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block">{g['buy']}</a>
+                </div>
                 <div class="pricing-card">
                     <div class="pricing-badge">{g['c4_badge']}</div>
                     <div class="pricing-title-row">
@@ -417,40 +462,6 @@ def build_gemini(code: str) -> str:
                 <p>{g['sec_p']}</p>
             </div>
             <div class="pricing-grid">
-                <div class="pricing-card">
-                    <div class="pricing-badge">{g['c1_badge']}</div>
-                    <div class="pricing-title-row">
-                        <img class="product-mark" src="{ICON['gemini']}" width="28" height="28" alt="" aria-hidden="true">
-                        <h3><span class="product-name">{g['c1_name']}</span> <span class="product-tier">{g['c1_tier']}</span></h3>
-                    </div>
-                    <p class="pricing-desc">{g['c1_desc']}</p>
-                    <div class="pricing-price">
-                        <span class="price-currency">&yen;</span>
-                        <span class="price-amount">208</span>
-                        <span class="price-period">{g['c1_period']}</span>
-                    </div>
-                    <ul class="pricing-features">
-{f1}
-                    </ul>
-                    <a href="{buy_ultra}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block">{g['buy']}</a>
-                </div>
-                <div class="pricing-card">
-                    <div class="pricing-badge">{g['c3_badge']}</div>
-                    <div class="pricing-title-row">
-                        <img class="product-mark" src="{ICON['gemini']}" width="28" height="28" alt="" aria-hidden="true">
-                        <h3><span class="product-name">{g['c3_name']}</span> <span class="product-tier">{g['c3_tier']}</span></h3>
-                    </div>
-                    <p class="pricing-desc">{g['c3_desc']}</p>
-                    <div class="pricing-price">
-                        <span class="price-currency">&yen;</span>
-                        <span class="price-amount">10.2</span>
-                        <span class="price-period">{g['c3_period']}</span>
-                    </div>
-                    <ul class="pricing-features">
-{f3}
-                    </ul>
-                    <a href="{buy_gmail}" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block">{g['buy']}</a>
-                </div>
                 <div class="pricing-card featured">
                     <div class="pricing-badge hot">{g['c2_badge']}</div>
                     <div class="pricing-title-row">
